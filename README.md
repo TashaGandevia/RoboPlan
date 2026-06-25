@@ -5,7 +5,7 @@
 
 > A low-friction, transparent, and flexible task planning app designed for adults with ADHD.
 
-[![Demo Video](DemoThumbnail.png)](Demo.mp4)
+[Demo Video](https://youtube.com/shorts/qqW7AgZjzzk)
 
 ## Overview
 
